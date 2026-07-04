@@ -1,0 +1,15 @@
+path: /data/WORKSPACE_PIYUSH/manufacturing/updated_augmented_dataset
+
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: helmet
+  1: person
+  2: gloves
+  3: without_gloves
+  4: without_helmet
+  5: mobile
+  6: shoes
+ 
